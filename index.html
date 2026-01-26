@@ -1,328 +1,283 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Padelisto · Politique de confidentialité</title>
-  <meta name="description" content="Politique de confidentialité de l'application Padelisto (iOS/Android). Informations RGPD, données collectées, droits des utilisateurs et sécurité." />
-  <meta property="og:title" content="Padelisto · Politique de confidentialité" />
-  <meta property="og:description" content="Politique de confidentialité Padelisto · RGPD, sécurité, chiffrement et droits des utilisateurs." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#37B679" />
-  <style>
-    :root{
-      --brand:#37B679;
-      --ink:#0d0f12;
-      --muted:#5b6470;
-      --bg:#ffffff;
-      --bg-alt:#f6faf8;
-      --card:#ffffff;
-      --border:#e6efe9;
-    }
-    *{box-sizing:border-box}
-    html,body{margin:0;padding:0}
-    body{
-      font-family: system-ui,-apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
-      color:var(--ink);
-      background:var(--bg);
-      line-height:1.6;
-    }
-    header.hero{
-      background:linear-gradient(120deg, var(--brand), #29a56a 60%);
-      color:white;
-      padding:56px 20px 72px;
-      text-align:center;
-      position:relative;
-      overflow:hidden;
-    }
-    header.hero:after{
-      content:"";
-      position:absolute;
-      inset:auto -20% -30% -20%;
-      height:240px;
-      background:radial-gradient(60% 60% at 50% 0%, rgba(255,255,255,.18), transparent 60%);
-      pointer-events:none;
-    }
-    .container{width:min(960px, 100%); margin:0 auto; padding:0 20px}
-    .brand{
-      display:inline-flex; align-items:center; gap:10px;
-      font-weight:800; letter-spacing:.3px; text-transform:uppercase;
-    }
-    .brand .dot{
-      width:26px;height:26px;border-radius:50%;
-      background:white; display:inline-block; box-shadow:0 2px 10px rgba(0,0,0,.15);
-      position:relative;
-    }
-    .brand .dot:after{
-      content:""; position:absolute; inset:6px; border-radius:50%;
-      background:var(--brand);
-    }
-    h1{font-size:clamp(28px, 5vw, 42px); margin:16px 0 8px}
-    p.lead{opacity:.95; max-width:800px; margin:0 auto}
-    nav.sticky{
-      top:-1px; position:sticky; z-index:50;
-      background:var(--bg); border-bottom:1px solid var(--border);
-    }
-    nav.sticky .nav-inner{
-      display:flex; gap:16px; padding:12px 0; flex-wrap:wrap;
-    }
-    nav.sticky a{
-      color:var(--muted); text-decoration:none; padding:8px 12px; border-radius:10px; border:1px solid transparent;
-    }
-    nav.sticky a:hover{border-color:var(--border); color:var(--ink)}
-    section{padding:40px 0}
-    .card{
-      background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; margin:16px 0;
-      box-shadow:0 1px 2px rgba(0,0,0,.03);
-    }
-    h2{font-size:clamp(22px, 3vw, 28px); margin:8px 0 12px}
-    h3{font-size:18px; margin:14px 0 8px}
-    ul{padding-left:18px; margin:8px 0}
-    .badge{
-      display:inline-block; padding:6px 10px; border:1px solid var(--border); border-radius:999px; font-size:12px; color:var(--muted);
-      background:var(--bg-alt);
-    }
-    .muted{color:var(--muted)}
-    .grid{
-      display:grid; gap:16px; grid-template-columns: repeat(12, 1fr);
-    }
-    .col-6{grid-column: span 6}
-    .col-12{grid-column: span 12}
-    @media (max-width:800px){ .col-6{grid-column: span 12} }
-    footer{
-      padding:40px 0 80px; background:var(--bg-alt); border-top:1px solid var(--border); color:var(--muted)
-    }
-    .pill{
-      background:#eaf8f1; color:#0c5c3e; border:1px solid #cdeedd; padding:6px 10px; border-radius:999px; font-size:12px; display:inline-flex; gap:8px; align-items:center;
-    }
-    code.kbd{font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace; background:#f3f5f7; border:1px solid #e8ebef; padding:2px 6px; border-radius:6px; font-size:12px}
-    a.inline{color:#0f7a55; text-underline-offset:2px}
-    .toc{display:flex; flex-wrap:wrap; gap:8px; margin-top:8px}
-    .toc a{border:1px solid var(--border); padding:6px 10px; border-radius:999px; color:var(--muted); text-decoration:none}
-    .toc a:hover{color:var(--ink)}
-    .update{font-size:14px; color:#245b43}
-  </style>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PadeLimit · Conditions Générales & Confidentialité</title>
+    <meta name="description"
+        content="Conditions d'utilisation et Politique de confidentialité de l'application PadeLimit. Informations sur la responsabilité, RGPD et sécurité." />
+    <meta property="og:title" content="PadeLimit · CGU & Confidentialité" />
+    <meta name="theme-color" content="#CCFD32" />
+    <style>
+        :root {
+            --brand: #CCFD32;
+            /* PadeLimit Primary Color */
+            --brand-dark: #a3cc28;
+            --ink: #0a0a0f;
+            /* Dark theme adaptation base */
+            --text: #1a1a1a;
+            --muted: #666;
+            --bg: #ffffff;
+            --bg-alt: #f8f9fa;
+            --card: #ffffff;
+            --border: #eef2f6;
+            --danger: #ef4444;
+            --danger-bg: #fef2f2;
+        }
+        * {
+            box-sizing: border-box
+        }
+        html,
+        body {
+            margin: 0;
+            padding: 0
+        }
+        body {
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+        header.hero {
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
+            color: white;
+            padding: 60px 20px 80px;
+            text-align: center;
+            position: relative;
+        }
+        .container {
+            width: min(960px, 100%);
+            margin: 0 auto;
+            padding: 0 20px
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--brand);
+            font-size: 24px;
+        }
+        h1 {
+            font-size: clamp(28px, 5vw, 42px);
+            margin: 20px 0 10px;
+            color: white
+        }
+        p.lead {
+            opacity: .9;
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 18px;
+            color: #e0e0e0
+        }
+        /* Warning Box Style */
+        .warning-box {
+            background: var(--danger-bg);
+            border: 2px solid var(--danger);
+            border-radius: 12px;
+            padding: 24px;
+            margin: 40px 0;
+            color: #991b1b;
+        }
+        .warning-title {
+            color: var(--danger);
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        section {
+            padding: 40px 0
+        }
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px;
+            margin: 24px 0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .05);
+        }
+        h2 {
+            font-size: 24px;
+            margin: 0 0 20px;
+            color: var(--ink);
+            font-weight: 800
+        }
+        h3 {
+            font-size: 18px;
+            margin: 20px 0 10px;
+            color: #404040;
+            font-weight: 700
+        }
+        ul {
+            padding-left: 20px;
+            margin: 10px 0
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        footer {
+            padding: 60px 0;
+            background: #0a0a0f;
+            color: #888;
+            margin-top: 60px;
+        }
+        .toc {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+            justify-content: center;
+        }
+        .toc a {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 16px;
+            border-radius: 30px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+        .toc a:hover {
+            background: var(--brand);
+            color: black
+        }
+        a.link {
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        a.link:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="container">
-      <div class="brand">
-        <span class="dot" aria-hidden="true"></span>
-        <span>PADELISTO</span>
-      </div>
-      <h1>Politique de confidentialité</h1>
-      <p class="lead">Comment nous collectons, utilisons et protégeons vos données au sein de l’application mobile Padelisto (iOS/Android).</p>
-      <p class="update">Dernière mise à jour&nbsp;: 3 novembre 2025</p>
-      <div class="toc">
-        <a href="#responsable">Responsable</a>
-        <a href="#donnees">Données collectées</a>
-        <a href="#utilisation">Utilisation</a>
-        <a href="#base-legale">Base légale</a>
-        <a href="#partage">Partage</a>
-        <a href="#securite">Sécurité & chiffrement</a>
-        <a href="#conservation">Conservation</a>
-        <a href="#droits">Vos droits (RGPD)</a>
-        <a href="#cookies">Cookies & SDK</a>
-        <a href="#hebergement">Hébergement</a>
-        <a href="#mineurs">Mineurs</a>
-        <a href="#modifs">Modifications</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-  </header>
-
-  <nav class="sticky">
-    <div class="container nav-inner">
-      <span class="badge">Padelisto · v1</span>
-      <span class="muted">Transparence · Simplicité · Contrôle</span>
-    </div>
-  </nav>
-
-  <main class="container">
-    <section id="responsable">
-      <div class="card">
-        <h2>1. Responsable du traitement</h2>
-        <p><strong>Padelisto</strong><br/>
-        Contact général : <a class="inline" href="mailto:support@padelisto.app">support@padelisto.app</a><br/>
-        Contact vie privée (RGPD) : <a class="inline" href="mailto:privacy@padelisto.app">privacy@padelisto.app</a></p>
-      </div>
-    </section>
-
-    <section id="donnees">
-      <div class="card">
-        <h2>2. Données collectées</h2>
-        <div class="grid">
-          <div class="col-6">
-            <h3>Compte & Profil</h3>
-            <ul>
-              <li>Identifiants d’authentification <em>(Sign in with Apple / Google)</em></li>
-              <li>Pseudo, photo de profil, niveau de jeu, rayon de recherche</li>
-              <li>Préférences (thème, notifications)</li>
-            </ul>
-            <h3>Activités</h3>
-            <ul>
-              <li>Matchs créés/joints (date, lieu, niveau)</li>
-              <li>Ligues (nom, membres, classement)</li>
-              <li>Statistiques (victoires, partenaires favoris)</li>
-              <li>Messages échangés dans les chats</li>
-            </ul>
-          </div>
-          <div class="col-6">
-            <h3>Technique & Diagnostic</h3>
-            <ul>
-              <li>Données d’appareil, OS, version de l’app</li>
-              <li>Logs d’erreur et performance (ex. Sentry)</li>
-              <li>Données d’approximation de localisation pour la recherche de matchs</li>
-            </ul>
-            <h3>Sources tierces</h3>
-            <ul>
-              <li>APIs Google (Maps/Places) pour l’autocomplétion d’adresse</li>
-              <li>Hébergement & base de données : Supabase</li>
-            </ul>
-          </div>
+    <header class="hero">
+        <div class="container">
+            <div class="brand">PADELIMIT</div>
+            <h1>Conditions Générales & Politique de Confidentialité</h1>
+            <p class="lead">Votre sécurité, vos données et nos responsabilités.</p>
+            <div class="toc">
+                <a href="#warning">⚠️ Responsabilité</a>
+                <a href="#donnees">Données</a>
+                <a href="#securite">Sécurité</a>
+                <a href="#droits">Vos Droits</a>
+                <a href="#contact">Contact</a>
+            </div>
         </div>
-        <p class="muted">Nous collectons uniquement les informations nécessaires au fonctionnement des fonctionnalités décrites (matchmaking, ligues, statistiques, chat).</p>
-      </div>
-    </section>
-
-    <section id="utilisation">
-      <div class="card">
-        <h2>3. Finalités d’utilisation</h2>
-        <ul>
-          <li>Authentifier les utilisateurs et gérer les comptes</li>
-          <li>Permettre de trouver, créer et rejoindre des matchs proches</li>
-          <li>Gérer les ligues, classements et chats entre joueurs</li>
-          <li>Fournir des statistiques personnelles</li>
-          <li>Améliorer l’app via métriques d’usage et corrections de bugs</li>
-          <li>Envoyer des notifications pertinentes liées à l’activité de l’utilisateur</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="base-legale">
-      <div class="card">
-        <h2>4. Base légale (RGPD)</h2>
-        <ul>
-          <li><strong>Exécution du contrat</strong> : fournir les fonctionnalités principales (matchs, ligues, chat)</li>
-          <li><strong>Intérêt légitime</strong> : sécurité, prévention de la fraude, amélioration produit</li>
-          <li><strong>Consentement</strong> : notifications facultatives, contenus marketing (si activés)</li>
-          <li><strong>Obligation légale</strong> : conservation limitée en cas de réquisition judiciaire</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="partage">
-      <div class="card">
-        <h2>5. Partage des données</h2>
-        <ul>
-          <li><strong>Hébergement & BDD :</strong> Supabase (UE lorsque disponible)</li>
-          <li><strong>Authentification :</strong> Apple Sign In, Google Sign In</li>
-          <li><strong>Cartographie :</strong> Google Maps/Places (autocomplétion d’adresses)</li>
-          <li><strong>Monitoring & erreurs :</strong> Outils de diagnostic (ex. Sentry)</li>
-        </ul>
-        <p class="muted">Nous ne vendons pas vos données. Les prestataires agissent en tant que sous‑traitants conformément au RGPD.</p>
-      </div>
-    </section>
-
-    <section id="securite">
-      <div class="card">
-        <h2>6. Sécurité & chiffrement</h2>
-        <p>Nous appliquons des mesures techniques et organisationnelles raisonnables pour protéger vos données.</p>
-        <div class="grid">
-          <div class="col-6">
-            <h3>Ce qui est en place</h3>
-            <ul>
-              <li><strong>Chiffrement en transit</strong> via TLS&nbsp;1.2+ pour toutes les communications</li>
-              <li>Contrôles d’accès stricts et journalisation des actions sensibles</li>
-              <li>Bonnes pratiques d’architecture (séparation des responsabilités, principe du moindre privilège)</li>
-            </ul>
-          </div>
-          <div class="col-6">
-            <h3>Déploiement en cours</h3>
-            <ul>
-              <li><strong>Chiffrement au repos côté base</strong> pour certaines catégories de données personnelles</li>
-              <li><strong>Chiffrement applicatif</strong> de champs sensibles (PII) avec rotation de clés</li>
-              <li>Renforcement des politiques de rétention et d’anonymisation</li>
-            </ul>
-            <p class="pill" title="Roadmap sécurité">🔐 Feature en cours de déploiement — des mises à jour seront publiées ici.</p>
-          </div>
+    </header>
+    <main class="container">
+        <!-- WARNING SECTION -->
+        <section id="warning">
+            <div class="warning-box">
+                <div class="warning-title">
+                    <svg style="width:24px;height:24px" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z">
+                        </path>
+                    </svg>
+                    LIMITATION DE RESPONSABILITÉ (IMPORTANT)
+                </div>
+                <p><strong>PadeLimit est exclusivement un outil logiciel de mise en relation.</strong></p>
+                <p>En utilisant cette application, vous reconnaissez expressément que :</p>
+                <ol>
+                    <li><strong>Nous ne sommes pas organisateurs :</strong> PadeLimit fournit uniquement la plateforme
+                        technique. Nous ne contrôlons pas les matchs physiques, les terrains ou les clubs.</li>
+                    <li><strong>Risques Physiques :</strong> Vous jouez sous votre entière responsabilité. PadeLimit
+                        décline toute responsabilité en cas de blessure, accident, malaise ou décès survenant lors d'un
+                        match trouvé via l'application.</li>
+                    <li><strong>Comportement des Joueurs :</strong> Nous ne pouvons garantir la bonne conduite,
+                        l'identité ou le niveau réel des autres utilisateurs. En cas de conflit, vol ou dégradation sur
+                        le terrain, la responsabilité de PadeLimit ne saurait être engagée.</li>
+                    <li><strong>Matériel :</strong> Vous êtes responsable de vos effets personnels.</li>
+                </ol>
+                <p style="margin-top:16px; font-weight:bold">EN RÉSUMÉ : VOUS UTILISEZ LE SERVICE ET PARTICIPEZ AUX
+                    MATCHS À VOS PROPRES RISQUES ET PÉRILS.</p>
+            </div>
+        </section>
+        <!-- DATA SECTION -->
+        <section id="donnees">
+            <div class="card">
+                <h2>1. Données Personnelles (Politique de Confidentialité)</h2>
+                <p>Conformément au RGPD, voici comment nous traitons vos informations :</p>
+                <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 32px">
+                    <div>
+                        <h3>Ce que nous collectons</h3>
+                        <ul>
+                            <li><strong>Identité :</strong> Email, Nom, Prénom, Photo (Avatar).</li>
+                            <li><strong>Jeu :</strong> Niveau de Padel, Préférences (Main, Côté), Statistiques.</li>
+                            <li><strong>Technique :</strong> Logs de crash, ID appareil (pour les notifications),
+                                Localisation approximative (pour trouver des terrains).</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Pourquoi nous l'utilisons</h3>
+                        <ul>
+                            <li><strong>Matchmaking :</strong> Vous proposer des partenaires de niveau équivalent.</li>
+                            <li><strong>Fonctionnalité :</strong> Gérer votre compte, vos matchs et vos scores.</li>
+                            <li><strong>Communication :</strong> Notifications de match, chat entre joueurs.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="partage">
+            <div class="card">
+                <h2>2. Partage & Tiers</h2>
+                <p>Nous ne vendons <strong>JAMAIS</strong> vos données à des publicitaires.</p>
+                <p>Vos données sont transmises uniquement à nos prestataires techniques sous-traitants (soumis au RGPD)
+                    :</p>
+                <ul>
+                    <li><strong>Supabase (Base de données) :</strong> Hébergement sécurisé des données utilisateurs.
+                    </li>
+                    <li><strong>Expo (Notifications) :</strong> Service d'envoi des notifications push.</li>
+                    <li><strong>Google/Apple (Auth) :</strong> Si vous utilisez la connexion sociale.</li>
+                    </itemize>
+            </div>
+        </section>
+        <section id="securite">
+            <div class="card">
+                <h2>3. Sécurité</h2>
+                <p>Nous appliquons les standards de sécurité de l'industrie :</p>
+                <ul>
+                    <li>Toutes les communications sont chiffrées (SSL/TLS).</li>
+                    <li>Les mots de passe ne sont pas stockés par nous (délégué à Supabase Auth).</li>
+                    <li>L'accès aux bases de données est restreint strictement aux besoins techniques.</li>
+                </ul>
+            </div>
+        </section>
+        <section id="droits">
+            <div class="card">
+                <h2>4. Vos Droits (Suppression)</h2>
+                <p>Vous avez le contrôle total sur vos données.</p>
+                <h3>Supprimer votre compte</h3>
+                <p>Vous pouvez demander la suppression immédiate et définitive de votre compte et de toutes vos données
+                    associées directement dans l'application :</p>
+                <p style="background:#f3f4f6; padding:12px; border-radius:8px; display:inline-block">
+                    Menu <strong>Mon Profil</strong> &rarr; <strong>Sécurité</strong> &rarr; <strong>Zone de
+                        Danger</strong> &rarr; <strong>Supprimer mon compte</strong>.
+                </p>
+                <p>Cette action est irréversible.</p>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="card">
+                <h2>Contact</h2>
+                <p>Pour toute question légale ou demande RGPD :</p>
+                <p><a href="mailto:contact@padelimit.app" class="link">contact@padelimit.app</a></p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container" style="text-align:center">
+            <div class="brand" style="margin-bottom:16px; color:#333">PADELIMIT</div>
+            <p>&copy; 2026 PadeLimit. Tous droits réservés.</p>
         </div>
-        <p class="muted">Note : certaines mesures listées dans “Déploiement en cours” sont en phase d’implémentation progressive et pourraient ne pas couvrir immédiatement 100% des données.</p>
-      </div>
-    </section>
-
-    <section id="conservation">
-      <div class="card">
-        <h2>7. Durées de conservation</h2>
-        <ul>
-          <li>Compte actif : conservation des données nécessaires au service</li>
-          <li>Suppression du compte : suppression/anonymisation dans des délais raisonnables</li>
-          <li>Logs techniques : durées courtes et proportionnées (diagnostic et sécurité)</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="droits">
-      <div class="card">
-        <h2>8. Vos droits</h2>
-        <p>Conformément au RGPD, vous disposez des droits d’accès, rectification, effacement, limitation, opposition et portabilité.</p>
-        <p>Pour exercer vos droits : <a class="inline" href="mailto:privacy@padelisto.app">privacy@padelisto.app</a>. Nous répondrons dans les meilleurs délais.</p>
-      </div>
-    </section>
-
-    <section id="cookies">
-      <div class="card">
-        <h2>9. Cookies & SDK</h2>
-        <ul>
-          <li>Nous utilisons des SDK mobiles nécessaires au bon fonctionnement (authentification, cartes, diagnostics).</li>
-          <li>Aucune publicité ciblée n’est affichée dans Padelisto.</li>
-          <li>Les cookies (le cas échéant sur le site web) sont limités aux besoins techniques.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="hebergement">
-      <div class="card">
-        <h2>10. Hébergement & transferts</h2>
-        <p>Les services sont principalement opérés au sein de l’Union Européenne lorsque cette option est disponible chez nos prestataires. Si un transfert hors UE est nécessaire, nous appliquons des garanties appropriées (clauses contractuelles types, mesures supplémentaires).</p>
-      </div>
-    </section>
-
-    <section id="mineurs">
-      <div class="card">
-        <h2>11. Utilisateurs mineurs</h2>
-        <p>Padelisto est destinée à un public général. Si vous êtes parent ou tuteur et pensez que votre enfant nous a fourni des données, contactez‑nous pour demander la suppression.</p>
-      </div>
-    </section>
-
-    <section id="modifs">
-      <div class="card">
-        <h2>12. Modifications de la politique</h2>
-        <p>Nous pouvons mettre à jour cette politique pour refléter l’évolution de l’application et des exigences réglementaires. La date de mise à jour figure en en‑tête. En cas de changement majeur, une notification pourra être affichée dans l’app.</p>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="card">
-        <h2>13. Nous contacter</h2>
-        <p>Pour toute question, écrivez‑nous à <a class="inline" href="mailto:support@padelisto.app">support@padelisto.app</a> ou <a class="inline" href="mailto:privacy@padelisto.app">privacy@padelisto.app</a>.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <div class="grid">
-        <div class="col-6">
-          <strong>Padelisto</strong><br/>
-          Politique de confidentialité · © 2025
-        </div>
-        <div class="col-6" style="text-align:right">
-          <a class="inline" href="#responsable">Haut de page ↑</a>
-        </div>
-      </div>
-      <p class="muted" style="margin-top:16px">Inspiré par la clarté de politiques publiques modernes (ex. Matchi). Aucun contenu tiers n’est reproduit.</p>
-    </div>
-  </footer>
+    </footer>
 </body>
 </html>
