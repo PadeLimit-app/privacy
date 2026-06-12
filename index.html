@@ -165,6 +165,7 @@
             <div class="toc">
                 <a href="#warning">⚠️ Responsabilité</a>
                 <a href="#donnees">Données</a>
+                <a href="#conservation">Conservation</a>
                 <a href="#securite">Sécurité</a>
                 <a href="#droits">Vos Droits</a>
                 <a href="#contact">Contact</a>
@@ -233,16 +234,37 @@
                 <p>Vos données sont transmises uniquement à nos prestataires techniques sous-traitants (soumis au RGPD)
                     :</p>
                 <ul>
-                    <li><strong>Supabase (Base de données) :</strong> Hébergement sécurisé des données utilisateurs.
-                    </li>
+                    <li><strong>Supabase (Base de données) :</strong> Hébergement sécurisé des données utilisateurs
+                        (Union Européenne).</li>
                     <li><strong>Expo (Notifications) :</strong> Service d'envoi des notifications push.</li>
                     <li><strong>Google/Apple (Auth) :</strong> Si vous utilisez la connexion sociale.</li>
-                    </itemize>
+                    <li><strong>Sentry (Diagnostic) :</strong> Collecte des rapports de crash et d'erreurs techniques
+                        afin de corriger les bugs. Données hébergées dans l'Union Européenne (Francfort).</li>
+                    <li><strong>Google Firebase Analytics (Statistiques) :</strong> Mesure de l'utilisation de
+                        l'application (écrans visités, fonctionnalités utilisées). <strong>Uniquement avec votre
+                            consentement</strong>, demandé au premier lancement et modifiable à tout moment dans
+                        <em>Profil &rarr; Confidentialité &rarr; Statistiques d'utilisation</em>.</li>
+                    <li><strong>Google Maps / Places (Cartes) :</strong> Recherche de clubs et de terrains à proximité.
+                        Vos requêtes de recherche de lieux transitent par les serveurs de Google.</li>
+                </ul>
+            </div>
+        </section>
+        <section id="conservation">
+            <div class="card">
+                <h2>3. Durées de Conservation</h2>
+                <ul>
+                    <li><strong>Données de compte (profil, matchs, messages) :</strong> conservées tant que votre compte
+                        est actif, supprimées définitivement dès la suppression de votre compte.</li>
+                    <li><strong>Rapports de crash et logs techniques (Sentry) :</strong> 90 jours maximum.</li>
+                    <li><strong>Statistiques d'utilisation (Firebase Analytics) :</strong> 14 mois maximum.</li>
+                    <li><strong>Jetons de notification push :</strong> supprimés à la déconnexion ou à la suppression du
+                        compte.</li>
+                </ul>
             </div>
         </section>
         <section id="securite">
             <div class="card">
-                <h2>3. Sécurité</h2>
+                <h2>4. Sécurité</h2>
                 <p>Nous appliquons les standards de sécurité de l'industrie :</p>
                 <ul>
                     <li>Toutes les communications sont chiffrées (SSL/TLS).</li>
@@ -253,16 +275,31 @@
         </section>
         <section id="droits">
             <div class="card">
-                <h2>4. Vos Droits (Suppression)</h2>
-                <p>Vous avez le contrôle total sur vos données.</p>
+                <h2>5. Vos Droits (RGPD)</h2>
+                <p>Conformément au RGPD, vous disposez des droits suivants sur vos données personnelles :</p>
+                <ul>
+                    <li><strong>Droit d'accès :</strong> obtenir une copie des données que nous détenons sur vous.</li>
+                    <li><strong>Droit de rectification :</strong> corriger vos données directement dans l'application
+                        (<em>Profil &rarr; Modifier le profil</em>) ou sur demande.</li>
+                    <li><strong>Droit à l'effacement :</strong> supprimer votre compte et vos données (voir
+                        ci-dessous).</li>
+                    <li><strong>Droit à la portabilité :</strong> recevoir vos données dans un format structuré, sur
+                        demande à <a href="mailto:contact@padelimit.app" class="link">contact@padelimit.app</a>.</li>
+                    <li><strong>Droit d'opposition et de retrait du consentement :</strong> notamment pour les
+                        statistiques d'utilisation, désactivables à tout moment dans <em>Profil &rarr;
+                            Confidentialité</em>.</li>
+                    <li><strong>Droit de réclamation :</strong> auprès de la CNIL (<a href="https://www.cnil.fr"
+                            class="link">www.cnil.fr</a>) si vous estimez que vos droits ne sont pas respectés.</li>
+                </ul>
                 <h3>Supprimer votre compte</h3>
-                <p>Vous pouvez demander la suppression immédiate et définitive de votre compte et de toutes vos données
+                <p>Vous pouvez supprimer immédiatement et définitivement votre compte et toutes vos données
                     associées directement dans l'application :</p>
                 <p style="background:#f3f4f6; padding:12px; border-radius:8px; display:inline-block">
                     Menu <strong>Mon Profil</strong> &rarr; <strong>Sécurité</strong> &rarr; <strong>Zone de
                         Danger</strong> &rarr; <strong>Supprimer mon compte</strong>.
                 </p>
-                <p>Cette action est irréversible.</p>
+                <p>Cette action est irréversible. Si vous n'avez plus accès à l'application, consultez la page
+                    <a href="./supprimer-compte/" class="link">Suppression de compte et des données</a>.</p>
             </div>
         </section>
         <section id="contact">

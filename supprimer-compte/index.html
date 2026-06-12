@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PadeLimit · Suppression de compte et des données</title>
+    <meta name="description"
+        content="Comment supprimer votre compte PadeLimit et toutes vos données personnelles, depuis l'application ou sur demande." />
+    <meta name="theme-color" content="#CCFD32" />
+    <style>
+        :root {
+            --brand: #CCFD32;
+            --ink: #0a0a0f;
+            --text: #1a1a1a;
+            --muted: #666;
+            --bg: #ffffff;
+            --border: #eef2f6;
+        }
+        * { box-sizing: border-box }
+        html, body { margin: 0; padding: 0 }
+        body {
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+        header.hero {
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
+            color: white;
+            padding: 60px 20px 80px;
+            text-align: center;
+        }
+        .container { width: min(960px, 100%); margin: 0 auto; padding: 0 20px }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--brand);
+            font-size: 24px;
+        }
+        h1 { font-size: clamp(28px, 5vw, 42px); margin: 20px 0 10px; color: white }
+        p.lead { opacity: .9; max-width: 800px; margin: 0 auto; font-size: 18px; color: #e0e0e0 }
+        section { padding: 40px 0 }
+        .card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px;
+            margin: 24px 0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .05);
+        }
+        h2 { font-size: 24px; margin: 0 0 20px; color: var(--ink); font-weight: 800 }
+        ul, ol { padding-left: 20px; margin: 10px 0 }
+        li { margin-bottom: 8px }
+        a.link { color: #0066cc; text-decoration: none; font-weight: 600 }
+        a.link:hover { text-decoration: underline }
+        .path {
+            background: #f3f4f6;
+            padding: 12px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+        footer { padding: 60px 0; background: #0a0a0f; color: #888; margin-top: 60px }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <div class="brand">PADELIMIT</div>
+            <h1>Suppression de compte et des données</h1>
+            <p class="lead">Comment supprimer définitivement votre compte PadeLimit et les données associées.</p>
+        </div>
+    </header>
+    <main class="container">
+        <section>
+            <div class="card">
+                <h2>Depuis l'application (immédiat)</h2>
+                <p>Si vous avez l'application PadeLimit installée, vous pouvez supprimer votre compte directement :</p>
+                <p class="path">
+                    Menu <strong>Mon Profil</strong> &rarr; <strong>Sécurité</strong> &rarr;
+                    <strong>Zone de Danger</strong> &rarr; <strong>Supprimer mon compte</strong>
+                </p>
+                <p>La suppression est <strong>immédiate et irréversible</strong>.</p>
+            </div>
+            <div class="card">
+                <h2>Sans l'application (sur demande)</h2>
+                <p>Si vous avez désinstallé l'application ou ne pouvez plus vous connecter, envoyez un email à
+                    <a href="mailto:contact@padelimit.app?subject=Demande%20de%20suppression%20de%20compte"
+                        class="link">contact@padelimit.app</a> avec pour objet
+                    « Demande de suppression de compte », <strong>depuis l'adresse email associée à votre compte
+                        PadeLimit</strong> (pour vérifier votre identité).</p>
+                <p>Votre demande sera traitée sous <strong>30 jours maximum</strong>, conformément au RGPD. Vous
+                    recevrez une confirmation par email une fois la suppression effectuée.</p>
+            </div>
+            <div class="card">
+                <h2>Données supprimées</h2>
+                <p>La suppression du compte entraîne l'effacement définitif de :</p>
+                <ul>
+                    <li>Votre profil (nom, prénom, email, pseudo, photo, niveau de jeu, préférences) ;</li>
+                    <li>Vos matchs, participations et statistiques de jeu ;</li>
+                    <li>Vos messages dans les discussions de matchs et de ligues ;</li>
+                    <li>Vos relations (amis, demandes), signalements et blocages ;</li>
+                    <li>Vos jetons de notification push.</li>
+                </ul>
+                <p>Les rapports de crash techniques anonymes (Sentry) expirent automatiquement sous 90 jours et les
+                    statistiques d'utilisation (Firebase Analytics, si vous y aviez consenti) sous 14 mois.</p>
+                <p>Pour plus de détails, consultez notre
+                    <a href="../" class="link">Politique de Confidentialité</a>.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container" style="text-align:center">
+            <div class="brand" style="margin-bottom:16px; color:#333">PADELIMIT</div>
+            <p>&copy; 2026 PadeLimit. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
